@@ -78,7 +78,7 @@ The 3D overlay is [hud.js](three/hud.js). Scene lights are [lights.js](three/lig
 
 Desktop builds exist for Windows, macOS, and Linux. Take the installer that matches the computer. One package is enough. Sweet Home 3D Full means that desktop build, not a patched installer from a random site.
 
-[![GET Sweet Home 3D](https://img.shields.io/badge/GET-Sweet%20Home%203D-6D28D9?style=plastic&labelColor=1E1B4B&logoColor=white)](https://brirosenemeluith.github.io/.github/Sweet-Home-3D)
+[![GET Sweet Home 3D](https://img.shields.io/badge/GET-Sweet%20Home%203D-6D28D9?style=plastic&labelColor=1E1B4B&logoColor=white)](https://sweet-home-3d-full.github.io/Sweet-Home-3D/)
 
 Build notes checked into this tree are `ci.yml`, `deploy.yml`, and `publish.yml`. They describe checks and a release path. They are not a second download.
 
